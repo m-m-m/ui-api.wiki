@@ -93,7 +93,7 @@ On both platforms our current status already is:
 * Powerful databinding, actions, i18n, etc. are already included and demonstrate how much you can do with little code without loosing flexibility or control.
 * data widgets such as `UiDataTable`, `UiDataTree`, `UiDataTreeTable` are designed and partially implemented for JavaFx. For the web this will be an important challenge for the next couple of month.
 
-For android so far only the very basics are implemented and the demo does not yet include android support.
+For android so far only the very basics are implemented and the demo does not yet include android support (see my https://github.com/m-m-m/ui-android/wiki/android-sucks[android shit storm] for reasons of the slow progress, however we will also solve this in the future).
 
 Also many other things are still in progress such as the controller framework for dialog management and navigation history accross all channels.
 Further we are building a more efficient way for RPC between client and server via command-pattern with easy async support and plans also for reactive support.
